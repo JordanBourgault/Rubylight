@@ -1566,14 +1566,19 @@ impl<'a> App<'a> {
             intent,
         };
         stream::start(self.hosts.client(&uuid), request, self.tx.clone(), interrupt);
+        // One toast shows at a time, so what the start has to say goes in one.
+        let mut notices = Vec::new();
         if pyrowave {
             logf!("codec: PyroWave needs a GPU decoder this TV lacks; this stream uses Automatic");
-            self.toast("PyroWave isn’t available on a TV: this stream uses Automatic.".to_owned());
+            notices.push("PyroWave isn’t available on a TV: this stream uses Automatic.");
         }
         // Above 4K60 the TV's decoder may fall behind: said at every start, as Settings says it.
         if nightjar_desktop_ui::ui::tv_stream::stream_may_fall_behind(width, height, fps) {
             logf!("stream {width}x{height}@{fps} is above 4K60: the decoder may fall behind");
-            self.toast(nightjar_desktop_ui::ui::tv_stream::fall_behind_warning().to_owned());
+            notices.push(nightjar_desktop_ui::ui::tv_stream::fall_behind_warning());
+        }
+        if !notices.is_empty() {
+            self.toast(notices.join(" "));
         }
         self.dirty = true;
     }

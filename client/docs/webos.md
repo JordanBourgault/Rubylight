@@ -2,7 +2,7 @@
 
 [Nightjar docs](index.md) › [Get started](index.md#get-started) · [Building](building.md) · [Code map](code-map.md)
 
-Nightjar runs as a native app on LG TVs with webOS 5 or later; it is tested on webOS 26 (an LG C5). It streams from PCs running Sunshine or another Moonlight host. You install it in the TV's Developer Mode as an `.ipk`.
+Nightjar runs as a native app on LG TVs with webOS 5 or later; it is tested on webOS 26 (an LG C5) and webOS 25 (an LG B2, 2022). It streams from PCs running Sunshine or another Moonlight host. You install it in the TV's Developer Mode as an `.ipk`.
 
 ## What it does
 
