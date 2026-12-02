@@ -2005,7 +2005,5 @@
 ["Choose which speaker or headset plays stream audio. System default follows your OS audio output.", "选择播放串流音频的扬声器或耳机。系统默认跟随操作系统音频输出。"]
 ["Microphone device", "麦克风设备"]
 ["Choose which microphone is sent to the PC. System default follows your OS input; picking a specific device on Windows bypasses system echo cancellation.", "选择发送到电脑的麦克风。系统默认跟随操作系统输入；在 Windows 上指定特定设备将绕过系统回声消除。"]
-["Makes the in-stream Control Center smaller or larger without scaling the stream. Auto follows Text and button size.", "在不缩放画面的情况下缩小或放大串流中的控制中心。自动将跟随“文字和按钮大小”。"]
-["Auto (follows Text and button size)", "自动（跟随文字和按钮大小）"]
 ["PyroWave isn’t available on a TV", "PyroWave 在电视上不可用"]
 ["This may be more than the TV can decode in time. If the stream falls behind, choose a lower frame rate or resolution.", "这可能超出电视及时解码的能力。如果串流越来越滞后，请选择较低的帧率或分辨率。"]

@@ -2005,7 +2005,5 @@
 ["Choose which speaker or headset plays stream audio. System default follows your OS audio output.", "ストリーム音声を再生するスピーカーまたはヘッドセットを選択します。システムデフォルトは OS の音声出力に従います。"]
 ["Microphone device", "マイクデバイス"]
 ["Choose which microphone is sent to the PC. System default follows your OS input; picking a specific device on Windows bypasses system echo cancellation.", "PC に送信するマイクを選択します。システムデフォルトは OS の入力に従います。Windows で特定のデバイスを選ぶとシステムエコーキャンセルは使われません。"]
-["Makes the in-stream Control Center smaller or larger without scaling the stream. Auto follows Text and button size.", "ストリームを拡大・縮小せずに、ストリーム内のコントロールセンターのサイズを変更します。自動は「テキストとボタンのサイズ」に従います。"]
-["Auto (follows Text and button size)", "自動（テキストとボタンのサイズに合わせる）"]
 ["PyroWave isn’t available on a TV", "PyroWave はテレビでは使用できません"]
 ["This may be more than the TV can decode in time. If the stream falls behind, choose a lower frame rate or resolution.", "テレビが時間内にデコードできる量を超えている可能性があります。ストリームが遅れる場合は、フレームレートまたは解像度を下げてください。"]

@@ -2005,7 +2005,5 @@
 ["Choose which speaker or headset plays stream audio. System default follows your OS audio output.", "Wybierz głośnik lub słuchawki odtwarzające dźwięk strumienia. Domyślne systemowe używa wyjścia audio systemu operacyjnego."]
 ["Microphone device", "Urządzenie mikrofonowe"]
 ["Choose which microphone is sent to the PC. System default follows your OS input; picking a specific device on Windows bypasses system echo cancellation.", "Wybierz mikrofon przesyłany do PC. Domyślne systemowe używa wejścia systemu; wybranie konkretnego urządzenia w Windows pomija systemową redukcję echa."]
-["Makes the in-stream Control Center smaller or larger without scaling the stream. Auto follows Text and button size.", "Zmniejsza lub powiększa Centrum sterowania podczas strumienia bez skalowania obrazu. Auto podąża za ustawieniem Rozmiar tekstu i przycisków."]
-["Auto (follows Text and button size)", "Auto (według Rozmiaru tekstu i przycisków)"]
 ["PyroWave isn’t available on a TV", "PyroWave nie jest dostępny na telewizorze"]
 ["This may be more than the TV can decode in time. If the stream falls behind, choose a lower frame rate or resolution.", "To może być więcej, niż telewizor zdąży zdekodować. Jeśli strumień zacznie się opóźniać, wybierz niższą liczbę klatek lub rozdzielczość."]
