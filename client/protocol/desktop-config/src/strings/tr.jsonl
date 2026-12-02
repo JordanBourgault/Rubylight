@@ -2005,3 +2005,7 @@
 ["Choose which speaker or headset plays stream audio. System default follows your OS audio output.", "Yayın sesini çalacak hoparlörü veya kulaklığı seçin. Sistem varsayılanı işletim sisteminin ses çıkışını kullanır."]
 ["Microphone device", "Mikrofon aygıtı"]
 ["Choose which microphone is sent to the PC. System default follows your OS input; picking a specific device on Windows bypasses system echo cancellation.", "PC’ye gönderilecek mikrofonu seçin. Sistem varsayılanı işletim sisteminin girişini kullanır; Windows’ta belirli bir aygıt seçmek sistem yankı iptalini devre dışı bırakır."]
+["Makes the in-stream Control Center smaller or larger without scaling the stream. Auto follows Text and button size.", "Yayını ölçeklemeden yayın içi Kontrol Merkezi’ni küçültür veya büyütür. Otomatik, Metin ve düğme boyutunu izler."]
+["Auto (follows Text and button size)", "Otomatik (Metin ve düğme boyutunu izler)"]
+["PyroWave isn’t available on a TV", "PyroWave televizyonda kullanılamaz"]
+["This may be more than the TV can decode in time. If the stream falls behind, choose a lower frame rate or resolution.", "Bu, TV'nin zamanında çözebileceğinden fazla olabilir. Yayın geride kalırsa daha düşük bir kare hızı veya çözünürlük seçin."]

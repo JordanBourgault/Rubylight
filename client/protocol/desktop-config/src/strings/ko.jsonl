@@ -2005,3 +2005,7 @@
 ["Choose which speaker or headset plays stream audio. System default follows your OS audio output.", "스트림 오디오를 재생할 스피커나 헤드셋을 선택합니다. 시스템 기본값은 OS 오디오 출력을 따릅니다."]
 ["Microphone device", "마이크 장치"]
 ["Choose which microphone is sent to the PC. System default follows your OS input; picking a specific device on Windows bypasses system echo cancellation.", "PC로 전송할 마이크를 선택합니다. 시스템 기본값은 OS 입력을 따르며, Windows에서 특정 장치를 선택하면 시스템 에코 제거를 우회합니다."]
+["Makes the in-stream Control Center smaller or larger without scaling the stream. Auto follows Text and button size.", "스트림 크기를 바꾸지 않고 스트림 내 제어 센터를 작거나 크게 조절합니다. 자동은 텍스트 및 버튼 크기를 따릅니다."]
+["Auto (follows Text and button size)", "자동(텍스트 및 버튼 크기에 맞춤)"]
+["PyroWave isn’t available on a TV", "PyroWave는 TV에서 사용할 수 없습니다"]
+["This may be more than the TV can decode in time. If the stream falls behind, choose a lower frame rate or resolution.", "TV가 제때 디코딩할 수 있는 양을 넘을 수 있습니다. 스트림이 뒤처지면 프레임 속도나 해상도를 낮추세요."]

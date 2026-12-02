@@ -2005,3 +2005,7 @@
 ["Choose which speaker or headset plays stream audio. System default follows your OS audio output.", "Виберіть динаміки або гарнітуру для відтворення звуку потоку. Системний за замовчуванням використовує вихід ОС."]
 ["Microphone device", "Пристрій мікрофона"]
 ["Choose which microphone is sent to the PC. System default follows your OS input; picking a specific device on Windows bypasses system echo cancellation.", "Виберіть мікрофон, який передається на ПК. Системний за замовчуванням використовує вхід ОС; вибір конкретного пристрою у Windows вимикає системне лунопоглинання."]
+["Makes the in-stream Control Center smaller or larger without scaling the stream. Auto follows Text and button size.", "Зменшує або збільшує Центр керування під час трансляції без масштабування відео. Авто слідує за параметром «Розмір тексту й кнопок»."]
+["Auto (follows Text and button size)", "Авто (як «Розмір тексту й кнопок»)"]
+["PyroWave isn’t available on a TV", "PyroWave недоступний на телевізорі"]
+["This may be more than the TV can decode in time. If the stream falls behind, choose a lower frame rate or resolution.", "Можливо, телевізор не встигне це декодувати. Якщо потік почне відставати, виберіть меншу частоту кадрів або роздільність."]

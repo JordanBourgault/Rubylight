@@ -2005,3 +2005,7 @@
 ["Choose which speaker or headset plays stream audio. System default follows your OS audio output.", "Chọn loa hoặc tai nghe phát âm thanh truyền phát. Mặc định hệ thống dùng thiết bị đầu ra của hệ điều hành."]
 ["Microphone device", "Thiết bị micrô"]
 ["Choose which microphone is sent to the PC. System default follows your OS input; picking a specific device on Windows bypasses system echo cancellation.", "Chọn micrô gửi tới PC. Mặc định hệ thống dùng đầu vào của hệ điều hành; chọn thiết bị cụ thể trên Windows sẽ bỏ qua khử tiếng vọng hệ thống."]
+["Makes the in-stream Control Center smaller or larger without scaling the stream. Auto follows Text and button size.", "Thu nhỏ hoặc phóng to Trung tâm điều khiển trong luồng mà không đổi tỉ lệ hình ảnh. Tự động theo Cỡ chữ và nút."]
+["Auto (follows Text and button size)", "Tự động (theo Cỡ chữ và nút)"]
+["PyroWave isn’t available on a TV", "PyroWave không khả dụng trên TV"]
+["This may be more than the TV can decode in time. If the stream falls behind, choose a lower frame rate or resolution.", "Mức này có thể vượt quá khả năng giải mã kịp thời của TV. Nếu luồng bị chậm dần, hãy chọn tốc độ khung hình hoặc độ phân giải thấp hơn."]
